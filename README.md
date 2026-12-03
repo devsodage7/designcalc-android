@@ -14,5 +14,9 @@ Latest debug APK: https://github.com/devsodage7/designcalc/releases/tag/v1.0-and
 - Kotlin + AndroidX WebView
 - Assets: web app (index.html, calc.js, app.js, styles.css)
 
+## Notes and limits
+- The linked APK is a debug build intended for testing.
+- Check inputs, units, results and relevant standards before using a calculation for a design decision. The [DesignCalc repository](https://github.com/devsodage7/designcalc) explains the formulas and their limits.
+
 ## License
 MIT
