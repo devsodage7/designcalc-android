@@ -1,3 +1,10 @@
+# Local-only files
+.env
+.env.*
+.secrets
+node_modules/
+dist/
+
 # Gradle / Android build output
 .gradle/
 build/
